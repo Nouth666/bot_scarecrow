@@ -1,0 +1,30 @@
+{
+  "name": "nouth-shop-bot",
+  "version": "1.0.0",
+  "description": "Telegram Bot для nouth.shop — приветствие и запуск Telegram Mini App",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node index.js",
+    "test": "ts-node src/messages.test.ts"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "mini-app",
+    "nouth-shop"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "grammy": "^1.28.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.9",
+    "ts-node-dev": "^2.0.0"
+  }
+}
